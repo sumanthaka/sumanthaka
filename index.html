@@ -1,942 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sumantha K A, Software Engineer</title>
+  <meta name="description" content="Sumantha K A is a software engineer in Bengaluru who cares about architecture and the decisions behind software. Currently at Fulfil.">
+  <meta name="author" content="Sumantha K A">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b181d">
+  <link rel="canonical" href="https://sumanthaka.github.io/sumanthaka/">
+  <meta property="og:title" content="Sumantha K A, Software Engineer">
+  <meta property="og:description" content="Code is the easy part now. Software engineer in Bengaluru.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sumanthaka.github.io/sumanthaka/">
+  <meta property="og:image" content="https://sumanthaka.github.io/sumanthaka/assets/me-400.jpg">
+  <link rel="icon" type="image/jpeg" href="./assets/me-400.jpg">
+  <link rel="preload" href="./assets/fonts/rubik-doodle-shadow.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XJKFSN4FJ2"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-XJKFSN4FJ2');
   </script>
-
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sumantha K A</title>
-  <meta name="description" content="Passionate and dedicated software engineer, BCA graduate with a 9.49 CGPA, recognized as the 'Best Outgoing Student BCA 2023.' Experienced in full-stack development, GPT-integrated platforms, and AWS deployments. Proven track record in coding competitions. Eager to contribute problem-solving skills, collaboration, and continuous learning to challenging projects. Strong analytical and critical thinking skills, effective communication, and teamwork abilities. Enthusiastic about leveraging Python expertise to make a positive impact in software development.">
-  <meta name="keywords" content="Python developer, full-stack developer,Full Stack developer, Software Engineer, coding competitions, BCA graduate, problem-solving, collaboration, continuous learning, analytical skills, critical thinking, effective communication, teamwork, AWS, GPT-integrated platforms, GPT Developer, software development, web development, programming, Django, React, Next.js, Docker, Git, Celery, Redis, Flask, Selenium, Beautiful Soup, Scrapy, SQLAlchemy, MySQL, MongoDB, HTML, CSS, Javascript, machine learning, algorithms, web scraping, Flask backend, RBAC system, Python scripting, Gitlab, Bootstrap, Tailwind, Zoom attendance, receipt generation, Demystifying Networks, Edubild, Fallible, News Summarizer, Student Sanctuary, Templify, Zoom Attendance, Ever Scholar, technology enthusiast, quick learner, problem solver, Sumantha K A">
-  <meta name="author" content="Sumantha K A">
-  <meta property="og:title" content="Sumantha K A - Software Engineer">
-  <meta property="og:description" content="Passionate and dedicated Python developer(software engineer), BCA graduate with a 9.49 CGPA, recognized as the 'Best Outgoing Student BCA 2023.' Eager to contribute problem-solving skills, collaboration, and continuous learning to challenging projects. Enthusiastic about leveraging Python expertise to make a positive impact in software development.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sumanthaka.github.io/sumanthaka/">
-  <meta property="og:image" name="image" content="./assets/landing_page.PNG">
-  <link rel="icon" type="image/x-icon" href="./assets/me.jpg">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.css" rel="stylesheet" />
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Rubik+Doodle+Shadow&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Rubik+Scribble&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Oswald&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Sevillana&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Sevillana&family=Simonetta&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/> 
-  <style>
-    @keyframes moveBlob {
-      to {
-        transform: translateX(100%) translateY(100%);
-      }
-    }
-
-  .blob {
-      /* animation: moveBlob linear infinite alternate; */
-      transition: all ease;
-    }
-  </style>
 </head>
 <body>
-  <div class="relative h-screen">
-    <!-- Blobs  -->
-    <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto">
-      <div id="blob1" class="absolute top-0 -left-4 w-72 h-72 bg-purple-300 rounded-full opacity-70 mix-blend-multiply filter blur-xl blob"></div>
-      <div id="blob2" class="absolute -bottom-8 left-28 w-72 h-72 bg-pink-300 rounded-full opacity-70 mix-blend-multiply filter blur-xl blob"></div>
-      <div id="blob3" class="absolute top-0 -right-4 w-72 h-72 bg-yellow-300 rounded-full opacity-70 mix-blend-multiply filter blur-xl blob"></div>
-      <div id="blob4" class="absolute bottom-0 right-0 w-72 h-72 bg-green-300 rounded-full opacity-70 mix-blend-multiply filter blur-xl blob"></div>
-      <!-- <div id="blob5" class="absolute bottom-0 right-0 w-72 h-72 bg-fuchsia-300 rounded-full opacity-70 mix-blend-multiply filter blur-xl blob"></div>
-      <div id="blob6" class="absolute bottom-0 right-0 w-72 h-72 bg-orange-300 rounded-full opacity-70 mix-blend-multiply filter blur-xl blob"></div>
-      <div id="blob7" class="absolute bottom-0 right-0 w-72 h-72 bg-teal-300 rounded-full opacity-70 mix-blend-multiply filter blur-xl blob"></div>
-      <div id="blob8" class="absolute bottom-0 right-0 w-72 h-72 bg-indigo-300 rounded-full opacity-70 mix-blend-multiply filter blur-xl blob"></div> -->
-    </div>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Navbar -->
-    <nav class="backdrop-filter backdrop-blur-sm w-full z-50">
-      <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 relative">
-        <span class="self-center text-2xl font-semibold whitespace-nowrap text-[#1e2452]" style="font-family: 'Quicksand'">Sumantha K A</span>
-        <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-default" aria-expanded="false">
-            <span class="sr-only">Open main menu</span>
-            <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
-                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
-            </svg>
-        </button>
-        <div class="hidden w-full md:block md:w-auto z-10" id="navbar-default">
-          <ul class="font-medium flex flex-col p-4 md:p-0 mt-4 rounded-lg md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0">
-            <li>
-              <a href="#about" class="block py-2 px-3 text-[#1e2452] rounded" style="font-family: 'Quicksand'">About</a>
-            </li>
-            <li>
-              <a href="#work" class="block py-2 px-3 text-[#1e2452] rounded" style="font-family: 'Quicksand'">Work</a>
-            </li>
-            <li>
-              <a href="#projects" class="block py-2 px-3 text-[#1e2452] rounded" style="font-family: 'Quicksand'">Projects</a>
-            </li>
-            <li>
-              <a href="#skills" class="block py-2 px-3 text-[#1e2452] rounded" style="font-family: 'Quicksand'">Skills</a>
-            </li>
-            <li>
-              <a href="#achievements" class="block py-2 px-3 text-[#1e2452] rounded" style="font-family: 'Quicksand'">Achievements</a>
-            </li>
-            <li>
-              <a href="#contact" class="block py-2 px-3 text-gray-900 rounded" style="font-family: 'Quicksand'">Contact</a>
-            </li>
-          </ul>
-        </div>
+  <main id="main">
+    <section class="hero">
+      <header class="wrap top">
+        <span>Sumantha K A</span>
+        <nav aria-label="Main">
+          <a href="#journey">Journey</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <div class="wrap hello">
+        <h1>Hello, I’m Sumantha</h1>
+        <div><p class="pitch">Code is the easy part now.</p>
+        <p class="lead">AI can write most of the lines. I care about what comes before them: the architecture, how systems fit together, and the decisions that are hard to undo. I’m a software engineer in Bengaluru, currently at Fulfil.</p></div>
+        <img class="me" src="./assets/me.webp" width="520" height="520" alt="Sumantha, smiling, in a blue shirt">
       </div>
-    </nav>
+    </section>
 
-    <main class="snap-proximity snap-y">
-      <!-- About -->
-      <section id="about" class="flex items-center justify-center h-screen relative z-30 transition-opacity ease-in-out duration-300 snap-center shrink-0">
-        <div>
-          <div class="max-w-screen px-4 sm:px-6 lg:px-8">
-            <div class="py-10">
-              <div class="text-center">
-                <h2 class="text-4xl text-sans text-[#1e2452] sm:text-5xl sm:tracking-tight lg:text-6xl" style="font-family: 'Rubik Doodle Shadow';">Hello, I’m Sumantha K A</h2>
-                <div class="flex justify-center">
-                  <p class="mt-5 max-w-5xl font-semibold text-xl text-[#41466e]" style="font-family: 'Quicksand'">
-                    Software Engineer, my journey is an ongoing quest for excellence, fueled by a passion for problem-solving and a relentless desire to stay at the forefront of technology.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="flex justify-center items-end">
-            <a href="#work">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down">
-                <path d="m6 9 6 6 6-6"/>
-              </svg>
-            </a>
-          </div>
+    <section class="journey" id="journey" aria-labelledby="journey-title">
+      <svg id="trail" aria-hidden="true"><path class="faint"/><path class="lit"/><circle class="glow" r="26"/><circle class="lamp" r="8"/></svg>
+      <h2 class="wrap" id="journey-title">How I got here</h2>
+
+      <article class="stop">
+        <div class="tale">
+          <p class="when">2020</p>
+          <h3>It started in college</h3>
+          <p>I was doing my BCA at Sindhi College, and we built Student Sanctuary: one safe place for students and teachers to talk, share notes and keep track of marks. I wrote its roles and permissions from scratch.</p>
+          <p>I graduated in 2023 as Best Outgoing Student.</p>
+            <a class="more" href="https://github.com/sumanthaka/student-sanctuary">Student Sanctuary on GitHub</a>
         </div>
-      </section>
+        <div class="art rose"><svg viewBox="0 0 400 240" role="img" aria-label="Illustration: a teacher and students talking in one shared space.">
+            <path d="M20 26h150a18 18 0 0 1 18 18v44a18 18 0 0 1-18 18H70l-24 22v-22H20A18 18 0 0 1 2 88V44a18 18 0 0 1 18-18z" fill="#e8ebe4"/><path d="M26 56h120M26 78h76" stroke="#0f2229" stroke-width="9" stroke-linecap="round"/>
+            <path d="M250 62h130a18 18 0 0 1 18 18v36a18 18 0 0 1-18 18h-14v22l-24-22h-92a18 18 0 0 1-18-18V80a18 18 0 0 1 18-18z" fill="#0f2229"/><path d="M256 90h110M256 110h62" stroke="#dfc077" stroke-width="9" stroke-linecap="round"/>
+            <g fill="#0f2229"><circle cx="62" cy="164" r="22"/><path d="M22 240q0-46 40-46t40 46z"/></g><g fill="#dfc077"><circle cx="168" cy="156" r="24"/><path d="M124 240q0-52 44-52t44 52z"/></g><g fill="#e8ebe4"><circle cx="330" cy="180" r="20"/><path d="M294 240q0-36 36-36t36 36z"/></g>
+          </svg></div>
+      </article>
 
-      <!-- Work Experience -->
-      <section id="work" class="flex items-center justify-center h-screen relative z-30 transition-opacity ease-in-out duration-300 snap-center shrink-0">
-        <div>
-          <div class="max-w-screen px-4 sm:px-6 lg:px-8">
-            <div class="py-10">
-              <div class="text-center">
-                <h2 class="text-4xl font-extrabold text-[#1e2452] sm:text-5xl sm:tracking-tight lg:text-6xl" style="font-family: 'Titillium Web', serif;">Work Experience</h2>
-                <div class="flex justify-center backdrop-filter backdrop-blur-sm p-5 rounded-md mt-2">
-                  <ol class="relative border-s border-[#1e2452] mt-8">
-                    <li class="mb-10 ms-4">
-                      <div class="absolute w-3 h-3 bg-[#1e2452] rounded-full mt-1.5 -start-1.5 border border-[#1e2452]"></div>
-                      <p class="mb-1 text-sm font-normal leading-none text-left text-[#1e2452]" style="font-family: 'Quicksand'">June 2024 - Present</p>
-                      <h3 class="text-lg font-semibold text-[#1e2452] text-left" style="font-family: 'Titillium Web', serif;">SDE 1</h3>
-                      <a href="https://www.fulfil.io/" target="_blank">
-                        <div class="mb-1 text-sm font-semibold leading-none text-left text-[#1e2452] flex items-center align-middle group" style="font-family: 'Quicksand'">
-                          <p>Fulfil</p>
-                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="inline-block h-4 w-4 shrink-0 transition-transform hover:-translate-y-1 hover:translate-x-1 group-hover:-translate-y-1 group-hover:translate-x-1 motion-reduce:transition-none ml-1 translate-y-px" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg>
-                        </div>
-                      </a>
-                      <div class="mb-4 text-base font-normal text-[#1e2452] text-left" style="font-family: 'Quicksand'">
-                        <!-- <ul>
-                        </ul> -->
-                      </div>
-                    </li>         
-                    <li class="mb-10 ms-4">
-                      <div class="absolute w-3 h-3 bg-[#1e2452] rounded-full mt-1.5 -start-1.5 border border-[#1e2452]"></div>
-                      <p class="mb-1 text-sm font-normal leading-none text-left text-[#1e2452]" style="font-family: 'Quicksand'">June 2024 - October 2025</p>
-                      <h3 class="text-lg font-semibold text-[#1e2452] text-left" style="font-family: 'Titillium Web', serif;">Software Engineer</h3>
-                      <a href="https://impress.ai" target="_blank">
-                        <div class="mb-1 text-sm font-semibold leading-none text-left text-[#1e2452] flex items-center align-middle group" style="font-family: 'Quicksand'">
-                          <p>Impress AI</p>
-                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="inline-block h-4 w-4 shrink-0 transition-transform hover:-translate-y-1 hover:translate-x-1 group-hover:-translate-y-1 group-hover:translate-x-1 motion-reduce:transition-none ml-1 translate-y-px" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg>
-                        </div>
-                      </a>
-                      <div class="mb-4 text-base font-normal text-[#1e2452] text-left" style="font-family: 'Quicksand'">
-                        <ul>
-
-                        </ul>
-                      </div>
-                    </li>  
-                    <li class="mb-10 ms-4">
-                      <div class="absolute w-3 h-3 bg-[#1e2452] rounded-full mt-1.5 -start-1.5 border border-[#1e2452]"></div>
-                      <p class="mb-1 text-sm font-normal leading-none text-left text-[#1e2452]" style="font-family: 'Quicksand'">August 2023 - June 2024</p>
-                      <h3 class="text-lg font-semibold text-[#1e2452] text-left" style="font-family: 'Titillium Web', serif;">Full Stack Developer</h3>
-                      <a href="https://edubild.com" target="_blank">
-                        <div class="mb-1 text-sm font-semibold leading-none text-left text-[#1e2452] flex items-center align-middle group" style="font-family: 'Quicksand'">
-                          <p>Edubild Technologies LLP</p>
-                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="inline-block h-4 w-4 shrink-0 transition-transform hover:-translate-y-1 hover:translate-x-1 group-hover:-translate-y-1 group-hover:translate-x-1 motion-reduce:transition-none ml-1 translate-y-px" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg>
-                        </div>
-                      </a>
-                      <div class="mb-4 text-base font-normal text-[#1e2452] text-left" style="font-family: 'Quicksand'">
-                        <ul>
-                          <li>
-                            Led architecture, containerization, and database planning for a GPT-integrated platform from inception to deployment.
-                          </li>
-                          <li>
-                            Developed a Whatsapp AI integration, allowing fine-tuning for individual users.
-                          </li>
-                          <li>
-                            Engineered web scrapers for lead generation from diverse online sources.
-                          </li>
-                          <li>
-                            Orchestrated successful AWS deployment for scalable applications.
-                          </li>
-                          <li>
-                            Collaborated effectively with cross‑functional teams, ensuring smooth communication and project progress tracking.
-                          </li>
-                          <li>
-                            Implemented Git for version control and established efficient code management workflows.
-                          </li>
-                        </ul>
-                      </div>
-                    </li>          
-                    <li class="mb-10 ms-4">
-                        <div class="absolute w-3 h-3 bg-[#1e2452] rounded-full mt-1.5 -start-1.5 border border-[#1e2452]"></div>
-                        <p class="mb-1 text-sm font-normal leading-none text-left text-[#1e2452]" style="font-family: 'Quicksand'">June 2023 - July 2023</p>
-                        <h3 class="text-lg font-semibold text-left text-[#1e2452]" style="font-family: 'Titillium Web', serif;">Software Engineer Intern</h3>
-                        <a href="https://fallible.co/" target="_blank">
-                          <div class="mb-1 text-sm font-semibold leading-none text-left text-[#1e2452] flex items-center align-middle group" style="font-family: 'Quicksand'">
-                            <p>Fallible</p>
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="inline-block h-4 w-4 shrink-0 transition-transform hover:-translate-y-1 hover:translate-x-1 group-hover:-translate-y-1 group-hover:translate-x-1 motion-reduce:transition-none ml-1 translate-y-px" aria-hidden="true"><path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path></svg>
-                          </div>
-                        </a>
-                        <div class="mb-4 text-base font-normal text-[#1e2452] text-left" style="font-family: 'Quicksand'">
-                          <ul>
-                            <li>
-                              Developed web scraping solutions to extract data from 8+ websites using Selenium, BeautifulSoup and Python
-                            </li>
-                            <li>
-                              Utilized docker for containerization, git for version control, Gitlab for collaborative development and Trello for task tracking
-                            </li>
-                            <li>
-                              Implemented web scraping, designed databases, and developed Flask backend for a website
-                            </li>
-                          </ul>
-                        </div>
-                    </li>
-                  </ol>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="flex justify-center items-end">
-            <a href="#projects">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down">
-                <path d="m6 9 6 6 6-6"/>
-              </svg>
-            </a>
-          </div>
+      <article class="stop">
+        <div class="tale">
+          <p class="when">2023</p>
+          <h3>What does a flight cost in points?</h3>
+          <p>My first internship, at Fallible. I wrote the scripts that pulled airline points prices from around eight websites and fed them into the team’s pipeline.</p>
+          <p>Near the end we made a small site: enter where you’re flying from and to, and get a rough estimate in points. I built its whole backend.</p>
         </div>
-      </section>
+        <div class="art sage"><svg viewBox="0 0 520 400" role="img" aria-label="Illustration: eight airline sites are read one by one. Below, a plane flies from Bengaluru to Delhi and the rough cost in points appears.">
+            <g transform="translate(8 8)"><rect x="0" y="0" width="56" height="66" rx="9" fill="#e8ebe4" /><path d="M0 16h56" stroke="#0f2229" stroke-width="3"/><rect x="10" y="26" width="36" height="5" rx="2.5" fill="#0f2229" opacity=".35"/><g class="read" style="--n:0"><rect x="0" y="0" width="56" height="66" rx="9" fill="#0f2229" /><path d="M18 34l7 7 12-14" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(72 8)"><rect x="0" y="0" width="56" height="66" rx="9" fill="#e8ebe4" /><path d="M0 16h56" stroke="#0f2229" stroke-width="3"/><rect x="10" y="26" width="36" height="5" rx="2.5" fill="#0f2229" opacity=".35"/><g class="read" style="--n:1"><rect x="0" y="0" width="56" height="66" rx="9" fill="#0f2229" /><path d="M18 34l7 7 12-14" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(136 8)"><rect x="0" y="0" width="56" height="66" rx="9" fill="#e8ebe4" /><path d="M0 16h56" stroke="#0f2229" stroke-width="3"/><rect x="10" y="26" width="36" height="5" rx="2.5" fill="#0f2229" opacity=".35"/><g class="read" style="--n:2"><rect x="0" y="0" width="56" height="66" rx="9" fill="#0f2229" /><path d="M18 34l7 7 12-14" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(200 8)"><rect x="0" y="0" width="56" height="66" rx="9" fill="#e8ebe4" /><path d="M0 16h56" stroke="#0f2229" stroke-width="3"/><rect x="10" y="26" width="36" height="5" rx="2.5" fill="#0f2229" opacity=".35"/><g class="read" style="--n:3"><rect x="0" y="0" width="56" height="66" rx="9" fill="#0f2229" /><path d="M18 34l7 7 12-14" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(264 8)"><rect x="0" y="0" width="56" height="66" rx="9" fill="#e8ebe4" /><path d="M0 16h56" stroke="#0f2229" stroke-width="3"/><rect x="10" y="26" width="36" height="5" rx="2.5" fill="#0f2229" opacity=".35"/><g class="read" style="--n:4"><rect x="0" y="0" width="56" height="66" rx="9" fill="#0f2229" /><path d="M18 34l7 7 12-14" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(328 8)"><rect x="0" y="0" width="56" height="66" rx="9" fill="#e8ebe4" /><path d="M0 16h56" stroke="#0f2229" stroke-width="3"/><rect x="10" y="26" width="36" height="5" rx="2.5" fill="#0f2229" opacity=".35"/><g class="read" style="--n:5"><rect x="0" y="0" width="56" height="66" rx="9" fill="#0f2229" /><path d="M18 34l7 7 12-14" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(392 8)"><rect x="0" y="0" width="56" height="66" rx="9" fill="#e8ebe4" /><path d="M0 16h56" stroke="#0f2229" stroke-width="3"/><rect x="10" y="26" width="36" height="5" rx="2.5" fill="#0f2229" opacity=".35"/><g class="read" style="--n:6"><rect x="0" y="0" width="56" height="66" rx="9" fill="#0f2229" /><path d="M18 34l7 7 12-14" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(456 8)"><rect x="0" y="0" width="56" height="66" rx="9" fill="#e8ebe4" /><path d="M0 16h56" stroke="#0f2229" stroke-width="3"/><rect x="10" y="26" width="36" height="5" rx="2.5" fill="#0f2229" opacity=".35"/><g class="read" style="--n:7"><rect x="0" y="0" width="56" height="66" rx="9" fill="#0f2229" /><path d="M18 34l7 7 12-14" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+            <rect x="0" y="100" width="520" height="300" rx="22" fill="#0f2229" />
+            <rect x="28" y="124" width="222" height="48" rx="12" fill="#e8ebe4" /><text x="46" y="155" fill="#0f2229" font-size="19" font-weight="500" text-anchor="start">Bengaluru</text><rect x="270" y="124" width="222" height="48" rx="12" fill="#e8ebe4" /><text x="288" y="155" fill="#0f2229" font-size="19" font-weight="500" text-anchor="start">Delhi</text>
+            <path d="M100 290A226.300 226.300 0 0 1 420 290" fill="none" stroke="#7596a0" stroke-width="4" stroke-dasharray="1 12" stroke-linecap="round"/>
+            <circle cx="100" cy="290" r="9" fill="#dfc077"/><circle cx="420" cy="290" r="9" fill="#dfc077"/>
+            <g class="plane"><path d="M292 223.700q0 7-12 7h-14l-16 25h-10l8-25h-16l-8 10h-8l5-17-5-17h8l8 10h16l-8-25h10l16 25h14q12 0 12 7z" fill="#e8ebe4"/></g>
+            <g class="points"><rect x="150" y="318" width="220" height="54" rx="27" fill="#dfc077" /><text x="260" y="352" fill="#0f2229" font-size="20" font-weight="600" text-anchor="middle">About 8,000 points</text></g>
+          </svg></div>
+      </article>
 
-      <!-- Projects -->
-      <section id="projects" class="flex items-center justify-center h-full relative z-30 transition-opacity ease-in-out duration-300 snap-center shrink-0">
-        <div  class="w-full h-full flex flex-col justify-center">
-          <div class="max-w-screen px-4 sm:px-6 lg:px-8">
-            <div class="py-10">
-              <div class="text-center relative">
-                <h2 class="text-4xl font-extrabold text-[#1e2452] sm:text-5xl sm:tracking-tight lg:text-6xl" style="font-family: 'Titillium Web', serif;">Projects</h2>
-                <div class="flex justify-center mt-6 backdrop-filter mx-36 rounded-lg lg:backdrop-blur-sm">
-                  <!-- Courosel -->
-                  <div class="relative w-screen xl:max-w-full glide-04">
-                    <!-- Slides -->
-                    <div class="overflow-hidden" data-glide-el="track">
-                        <ul class="relative w-full flex flex-no-wrap [backface-visibility: hidden] [transform-style: preserve-3d] [touch-action: pan-Y] [will-change: transform]">
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/vector-vision.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <a href="https://github.com/sumanthaka/VectorVision" target="_blank" class="mt-4 pt-3 flex justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">Vector Vision</h3>
-                                      <img src="./assets/github-mark.svg" class="w-4 h-4 ml-1 mt-1 flex justify-center align-middle items-center">
-                                    </a>
-                                    <p class="text-[#1e2452] font-semibold" style="font-family: 'Quicksand'">
-                                      Created a desktop app for offline image search and management, enabling text or image-based searches, quick folder access, and similarity searches to easily find and view related images.
-                                    </p>
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/textshark.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <!-- <a href="https://github.com/sumanthaka/student-sanctuary" target="_blank" class="mt-4 pt-3 flex justify-center items-center align-middle"> -->
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">TextShark</h3>
-                                      <!-- <img src="./assets/github-mark.svg" class="w-4 h-4 ml-1 mt-1 flex justify-center align-middle items-center"> -->
-                                    <!-- </a> -->
-                                    <p class="text-[#1e2452] font-semibold" style="font-family: 'Quicksand'">
-                                      Created a initiative focused on enriching student learning journeys. Empowering students and parents to pose inquiries and receive thorough responses. 
-                                      Revolutionized educational accessibility, offering a tailored learning platform and elucidating lesson concepts with ease.
-                                    </p>
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/student_sanctuary.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <a href="https://github.com/sumanthaka/student-sanctuary" target="_blank" class="mt-4 pt-3 flex justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">Student Sanctuary</h3>
-                                      <img src="./assets/github-mark.svg" class="w-4 h-4 ml-1 mt-1 flex justify-center align-middle items-center">
-                                    </a>
-                                    <p class="text-[#1e2452] font-semibold" style="font-family: 'Quicksand'">
-                                      Platform that aims to create a supportive and safe environment for students to connect with each other and with their teachers.
-                                      Implemented the RBAC system from scratch.
-                                      Developed various features like real time chat, announcements, marks management, advertisements, study materials and role management.
-                                    </p>
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/zoom_attendance.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <a href="https://github.com/sumanthaka/Zoom-Attendance" target="_blank" class="mt-4 pt-3 flex justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">Zoom Attendance</h3>
-                                      <img src="./assets/github-mark.svg" class="w-4 h-4 ml-1 mt-1 flex justify-center align-middle items-center">
-                                    </a>
-                                    <p class="text-[#1e2452] font-semibold" style="font-family: 'Quicksand'">
-                                      System that can automatically capture the participant list on Zoom meetings and use optical character recognition (OCR) technology to extract
-                                      the names of the participants
-                                      Reading from image and writing to Excel file.
-                                    </p>
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/News_API.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">News Summarizer API</h3>
-                                      <!-- <img src="./assets/github-mark.svg" class="w-4 h-4 ml-1 mt-1 flex justify-center align-middle items-center"> -->
-                                    </div>
-                                    <p class="text-[#1e2452] font-semibold" style="font-family: 'Quicksand'">
-                                      The News Summarizer API project efficiently extracts and condenses information from any given website, presenting it in a concise and easily digestible format through key points. Leveraging AI tools, it streamlines the content, offering users a quick overview of the news or articles without the need to read the entire text.
-                                    </p>
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/templify.PNG" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <a href="https://github.com/sumanthaka/templify" target="_blank" class="mt-4 pt-3 flex justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">Templify</h3>
-                                      <img src="./assets/github-mark.svg" class="w-4 h-4 ml-1 mt-1 flex justify-center align-middle items-center">
-                                    </a>
-                                    <p class="text-[#1e2452] font-semibold" style="font-family: 'Quicksand'">
-                                      Flask‑based app for cashier in temples that facilitates booking sevas, taking donations, and generating receipts.
-                                      Robust and user‑friendly application
-                                    </p>
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/ever_scholar.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <a href="https://github.com/sumanthaka/Ever-Scholar" target="_blank" class="mt-4 pt-3 flex justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">Ever Scholar</h3>
-                                      <img src="./assets/github-mark.svg" class="w-4 h-4 ml-1 mt-1 flex justify-center align-middle items-center">
-                                    </a>
-                                    <p class="text-[#1e2452] font-semibold" style="font-family: 'Quicksand'">
-                                      Faculty centric application which was aimed at school teachers for managing student attendance and marks.
-                                      Reading from image and writing to Excel file
-                                    </p>
-                                    </a>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                        </ul>
-                    </div>
-                    <!-- Controls -->
-                    <div class="flex items-center justify-center w-full gap-2 p-4" data-glide-el="controls">
-                        <button class="inline-flex items-center justify-center w-8 h-8 transition duration-300 border rounded-full lg:w-12 lg:h-12 text-slate-700 border-slate-700 hover:text-slate-900 hover:border-slate-900 focus-visible:outline-none bg-white/20" data-glide-dir="<" aria-label="prev slide">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
-                                <title>prev slide</title>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 15.75L3 12m0 0l3.75-3.75M3 12h18" />
-                            </svg>
-                        </button>
-                        <button class="inline-flex items-center justify-center w-8 h-8 transition duration-300 border rounded-full lg:w-12 lg:h-12 text-slate-700 border-slate-700 hover:text-slate-900 hover:border-slate-900 focus-visible:outline-none bg-white/20" data-glide-dir=">" aria-label="next slide">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
-                                <title>next slide</title>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
-                            </svg>
-                        </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="flex justify-center items-end">
-            <a href="#skills">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down">
-                <path d="m6 9 6 6 6-6"/>
-              </svg>
-            </a>
-          </div>
+      <article class="stop">
+        <div class="tale">
+          <p class="when">Aug 2023</p>
+          <h3>Interviews, run by AI</h3>
+          <p>My first full-time job, at Edubild. We built a platform where AI interviews the candidate out loud: it asks, listens and follows up, with no typing at all. I led its architecture from the first idea to running on AWS. Today it’s <a href="https://hirenex.ai/">Hirenex</a>.</p>
+          <p>Later I added WhatsApp to it, with mock interviews and an assistant that answered questions about the platform.</p>
+          <p class="made">Python, Django REST Framework, Next.js, OpenAI API, Docker, AWS</p>
         </div>
-      </section>
+        <div class="art blue"><svg viewBox="0 0 520 410" role="img" aria-label="Illustration: an AI interviewer and a candidate on a call. The AI asks a question, the candidate answers, and it asks a follow-up.">
+            <rect width="520" height="410" rx="24" fill="#0f2229"/>
+            <rect x="24" y="24" width="228" height="204" rx="16" fill="#1d3d46"/><rect class="bar" style="--n:0" x="86" y="117" width="9" height="26" rx="4.500" fill="#dfc077"/><rect class="bar" style="--n:1" x="102" y="104" width="9" height="52" rx="4.500" fill="#dfc077"/><rect class="bar" style="--n:2" x="118" y="90" width="9" height="80" rx="4.500" fill="#dfc077"/><rect class="bar" style="--n:3" x="134" y="78" width="9" height="104" rx="4.500" fill="#dfc077"/><rect class="bar" style="--n:4" x="150" y="90" width="9" height="80" rx="4.500" fill="#dfc077"/><rect class="bar" style="--n:5" x="166" y="104" width="9" height="52" rx="4.500" fill="#dfc077"/><rect class="bar" style="--n:6" x="182" y="117" width="9" height="26" rx="4.500" fill="#dfc077"/><text x="42" y="212" fill="#e8ebe4" font-size="18" font-weight="600">AI interviewer</text>
+            <clipPath id="tile"><rect x="268" y="24" width="228" height="204" rx="16"/></clipPath><g clip-path="url(#tile)"><rect x="268" y="24" width="228" height="204" fill="#9a9db8"/><circle cx="382" cy="104" r="36" fill="#e8ebe4"/><path d="M310 228q0-78 72-78t72 78z" fill="#e8ebe4"/></g><text x="286" y="212" fill="#0f2229" font-size="18" font-weight="600">You</text>
+            <g class="say one"><rect x="24" y="244" width="472" height="46" rx="12" fill="#dfc077"/><text x="42" y="274" fill="#0f2229" font-size="19"><tspan font-weight="700">AI</tspan><tspan dx="10">Tell me about a project you built.</tspan></text></g>
+            <g class="say two"><rect x="24" y="296" width="472" height="46" rx="12" fill="#e8ebe4"/><text x="42" y="326" fill="#0f2229" font-size="19"><tspan font-weight="700">You</tspan><tspan dx="10">An app that helps find lost pets.</tspan></text></g>
+            <g class="say three"><rect x="24" y="348" width="472" height="46" rx="12" fill="#dfc077"/><text x="42" y="378" fill="#0f2229" font-size="19"><tspan font-weight="700">AI</tspan><tspan dx="10">What was the hardest part?</tspan></text></g>
+          </svg></div>
+      </article>
 
-      <!-- Skills -->
-      <section id="skills" class="flex items-center justify-center h-screen relative z-30 transition-opacity ease-in-out duration-300 snap-center shrink-0">
-        <div>
-          <div class="max-w-screen px-4 sm:px-6 lg:px-8">
-            <div class="py-10">
-              <div class="text-center">
-                <h2 class="text-4xl font-extrabold text-[#1e2452] sm:text-5xl sm:tracking-tight lg:text-6xl" style="font-family: 'Titillium Web', sans-serif;">Skills</h2>
-                <div class="flex justify-center pt-4">
-                  <div>
-                    <div class="flex md:justify-center items-center align-middle gap-10 overflow-x-auto">
-                      <img src="./assets/python_logo.svg" />
-                      <img src="./assets/django_logo.png" />
-                      <img src="./assets/django_rest_logo.png" />
-                      <img src="./assets/flask_logo.png" />
-                      <img src="./assets/fastapi_logo.png" />
-                      <img src="./assets/selenium_logo.png" />
-                    </div>
-                    <div class="flex md:justify-center items-center align-middle gap-10 mt-5 overflow-x-auto">
-                      <img src="./assets/js_logo.png" />
-                      <img src="./assets/css3_logo.png" alt="CSS3" />
-                      <img src="./assets/html5_logo.png" alt="HTML5" />
-                      <img src="./assets/next_logo.png" />
-                      <img src="./assets/react_logo.png" />
-                      <img src="./assets/tailwind_logo.png" />
-                    </div>
-                    <div class="flex justify-center items-center align-middle gap-10 mt-5 overflow-x-auto">
-                      <img src="./assets/mongodb_logo.png" />
-                      <img src="./assets/postgres_logo.png" />
-                      <img src="./assets/mysql_logo.png" />
-                      <img src="./assets/chroma_logo.png" />
-                      <img src="./assets/redis_logo.png" />
-                    </div>
-                    <div class="flex md:justify-center items-center align-middle gap-10 mt-5 overflow-x-auto">
-                      <img src="./assets/git_logo.png" />
-                      <img src="./assets/docker_logo.png" />
-                      <img src="./assets/ubuntu_logo.png" />
-                      <img src="./assets/nginx_logo.png" />
-                      <img src="./assets/jenkins_logo.png" />
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="flex justify-center items-end">
-            <a href="#achievements">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down">
-                <path d="m6 9 6 6 6-6"/>
-              </svg>
-            </a>
-          </div>
+      <article class="stop">
+        <div class="tale">
+          <p class="when">Spring 2024</p>
+          <h3>Building for myself</h3>
+          <p>Around then I was making things after work too. Textshark answered school students’ questions from their own lessons. VectorVision finds a photo when you describe it, because nobody remembers a file name.</p>
+            <a class="more" href="https://medium.com/@sumanthakukkeka/vector-vision-transform-your-local-image-search-dd812cc1abe1">Read about it</a>
+            <a class="more" href="https://github.com/sumanthaka/VectorVision">VectorVision on GitHub</a>
         </div>
-      </section>
+        <div class="art dusk"><svg viewBox="0 0 400 230" role="img" aria-label="Illustration: searching for a misty forest finds the matching picture among others.">
+            <rect x="0" y="0" width="400" height="50" rx="25" fill="#e8ebe4"/>
+            <circle cx="28" cy="23" r="8" fill="none" stroke="#0f2229" stroke-width="3.5"/><path d="M34 29l7 7" stroke="#0f2229" stroke-width="3.5" stroke-linecap="round"/>
+            <text x="54" y="31" fill="#0f2229" font-size="18">misty forest at dawn</text>
+            <g transform="translate(0 78)">
+              <g opacity=".5"><rect width="112" height="130" rx="16" fill="#dcdccb"/><circle cx="56" cy="58" r="20" fill="#dfc077"/><path d="M0 92q56-26 112 0v22a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#54788a"/></g>
+              <g class="match" transform="translate(130 -8)"><rect width="140" height="146" rx="18" fill="#b5c7ce" stroke="#0f2229" stroke-width="5"/><circle cx="98" cy="42" r="15" fill="#e8ebe4"/><path d="M12 130l22-62 22 62zM44 130l26-82 26 82zM86 130l20-54 22 54z" fill="#0f2229"/><path d="M4 100q34-16 66 0t66-2v16q-34 14-66 2t-66 0z" fill="#e8ebe4" opacity=".7"/></g>
+              <g opacity=".5" transform="translate(288)"><rect width="112" height="130" rx="16" fill="#dcdccb"/><circle cx="56" cy="52" r="24" fill="#dfc077"/><circle cx="56" cy="52" r="9" fill="#dcdccb"/><path d="M56 76v40" stroke="#0f2229" stroke-width="6" stroke-linecap="round"/></g>
+            </g>
+          </svg></div>
+      </article>
 
-      <!-- Achievements -->
-      <section id="achievements" class="flex items-center justify-center h-full relative z-30 transition-opacity ease-in-out duration-300 snap-center shrink-0">
-        <div  class="w-full h-full flex flex-col justify-center">
-          <div class="max-w-screen px-4 sm:px-6 lg:px-8">
-            <div class="py-10">
-              <div class="text-center relative">
-                <h2 class="text-4xl font-extrabold text-[#1e2452] sm:text-5xl sm:tracking-tight lg:text-6xl" style="font-family: 'Titillium Web', serif;">Achievements</h2>
-                <div class="flex justify-center mt-6 backdrop-filter mx-36 rounded-lg lg:backdrop-blur-sm pt-3">
-                  <!-- Courosel -->
-                  <div class="relative w-screen xl:max-w-full glide">
-                    <!-- Slides -->
-                    <div class="overflow-hidden" data-glide-el="track">
-                        <ul class="relative w-full flex flex-no-wrap [backface-visibility: hidden] [transform-style: preserve-3d] [touch-action: pan-Y] [will-change: transform]">
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/best_outgoing.JPG" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">Best Outgoing Student BCA 2020-23</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">Sindhi College</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/best_participant.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">Best Participant of Techizen(2K23) IT Fest</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">Bangalore University</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/brain_buster.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">1st Prize in Brain Buster (IT Quiz)</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">Bangalore University</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/bug_busting.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">1st Prize in Bug Busting (Bug Solving Competition)</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">Bangalore University</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/code_snippets.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">2nd Prize in Code Snippets (Coding Competition)</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">Bangalore University</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/exploit_hunting.jpeg" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">1st Prize in Glitch (Exploit Hunting)</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">Kristu Jayanti College</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/st_annes_23_quiz.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">1st Prize in IT Quiz</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">St. Anne's First Grade College for Women</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/blind_coding.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">2nd Prize in Blind Coding</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">St. Anne's First Grade College for Women</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/kle_achievement.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">1st Prize in Coding and Quiz Competion</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">KLE Society's S Nijalingappa College</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/nptel.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">Top 1% Topper</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">NPTEL</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/st_annes_22.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">2nd place IT Quiz</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">St. Anne's First Grade College for Women</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                            <li>
-                              <div class="backdrop-filter backdrop-blur-sm w-full h-full">
-                                <div class="mx-0 sm:mx-10 lg:mx-20 xl:mx-[16rem] max-xl:mx-[28rem]">
-                                  <img src="./assets/game_of_codes.png" class="w-full rounded-md">
-                                </div>
-                                <div class="w-full mt-2">
-                                  <div>
-                                    <div class="mt-4 pt-3 flex flex-col justify-center items-center align-middle">
-                                      <h3 class="text-[#1e2452] font-bold text-2xl" style="font-family: 'Titillium Web', serif;">2nd Prize in Game of Codes</h3>
-                                      <p class="text-[#1e2452]" style="font-family: 'Quicksand'">Presidency College</p>
-                                    </div>
-                                  </div>
-                                </div>
-                              </div>
-                            </li>
-                        </ul>
-                    </div>
-                    <!-- Controls -->
-                    <div class="flex items-center justify-center w-full gap-2 p-4" data-glide-el="controls">
-                        <button class="inline-flex items-center justify-center w-8 h-8 transition duration-300 border rounded-full lg:w-12 lg:h-12 text-slate-700 border-slate-700 hover:text-slate-900 hover:border-slate-900 focus-visible:outline-none bg-white/20" data-glide-dir="<" aria-label="prev slide">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
-                                <title>prev slide</title>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 15.75L3 12m0 0l3.75-3.75M3 12h18" />
-                            </svg>
-                        </button>
-                        <button class="inline-flex items-center justify-center w-8 h-8 transition duration-300 border rounded-full lg:w-12 lg:h-12 text-slate-700 border-slate-700 hover:text-slate-900 hover:border-slate-900 focus-visible:outline-none bg-white/20" data-glide-dir=">" aria-label="next slide">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
-                                <title>next slide</title>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
-                            </svg>
-                        </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="flex justify-center items-end">
-            <a href="#contact">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down">
-                <path d="m6 9 6 6 6-6"/>
-              </svg>
-            </a>
-          </div>
+      <article class="stop">
+        <div class="tale">
+          <p class="when">Jun 2024</p>
+          <h3>From a chat to a form</h3>
+          <p><a href="https://impress.ai/">Impress AI</a> is a hiring platform for large companies, where candidates answer screening questions in a chat. I worked on giving them a form instead, which could be switched on for any chat already set up.</p>
+          <p>The hard part wasn’t the form. It was making it work with all the complex workflows companies had already set up. I owned the whole backend for it.</p>
+          <p>I also designed and built the platform’s search, added PGP encryption to its APIs, and made guided tours that non-technical teams could set up themselves.</p>
+          <p class="made">Python, Django, Celery, Redis, Elasticsearch, React, AWS</p>
         </div>
-      </section>
+        <div class="art trio"><div class="scene"><svg viewBox="0 0 520 330" role="img" aria-label="Illustration: a switch turns a screening chat into a form with the same questions and answers.">
+            <text x="166" y="29" fill="#0f2229" font-size="20" font-weight="600">Chat</text><rect x="226" y="4" width="68" height="36" rx="18" fill="#0f2229"/><circle class="knob" cx="276" cy="22" r="13" fill="#dfc077"/><text x="308" y="29" fill="#0f2229" font-size="20" font-weight="600">Form</text>
+            <rect y="60" width="244" height="270" rx="20" fill="#0f2229"/>
+            <g class="say one"><rect x="14" y="76" width="150" height="44" rx="15" fill="#1d3d46"/><text x="30" y="104" fill="#e8ebe4" font-size="18" font-weight="500">Your name?</text></g><g class="say one"><rect x="142" y="128" width="88" height="44" rx="15" fill="#e8ebe4"/><text x="158" y="156" fill="#0f2229" font-size="18" font-weight="500">Asha</text></g>
+            <g class="say two"><rect x="14" y="192" width="206" height="44" rx="15" fill="#1d3d46"/><text x="30" y="220" fill="#e8ebe4" font-size="18" font-weight="500">Years of experience?</text></g><g class="say two"><rect x="176" y="244" width="54" height="44" rx="15" fill="#e8ebe4"/><text x="192" y="272" fill="#0f2229" font-size="18" font-weight="500">3</text></g>
+            <g class="say four"><rect x="284" y="60" width="236" height="270" rx="20" fill="#e8ebe4"/><text x="304" y="92" fill="#0f2229" font-size="16" font-weight="600">Your name</text><rect x="304" y="101" width="196" height="38" rx="8" fill="#fff" stroke="#7d9dac" stroke-width="2"/><text x="316" y="126" fill="#0f2229" font-size="18" font-weight="500">Asha</text><text x="304" y="172" fill="#0f2229" font-size="16" font-weight="600">Years of experience</text><rect x="304" y="181" width="196" height="38" rx="8" fill="#fff" stroke="#7d9dac" stroke-width="2"/><text x="316" y="206" fill="#0f2229" font-size="18" font-weight="500">3</text><rect x="304" y="266" width="196" height="44" rx="10" fill="#dfc077"/><text x="402" y="294" fill="#0f2229" font-size="18" font-weight="600" text-anchor="middle">Submit</text></g>
+          </svg></div><figure><svg viewBox="0 0 240 150" aria-hidden="true"><rect x="8" y="10" width="224" height="38" rx="19" fill="#e8ebe4"/><circle cx="30" cy="28" r="6.500" fill="none" stroke="#0f2229" stroke-width="3.500"/><path d="M35 33l6 6" stroke="#0f2229" stroke-width="3.500" stroke-linecap="round"/><rect x="52" y="25" width="92" height="8" rx="4" fill="#0f2229"/><rect x="8" y="62" width="224" height="34" rx="10" fill="#0f2229"/><rect x="24" y="75" width="120" height="8" rx="4" fill="#dcdccb"/><path d="M204 79l6 6 10-12" fill="none" stroke="#dfc077" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="106" width="224" height="34" rx="10" fill="#e8ebe4" opacity=".6"/><rect x="24" y="119" width="90" height="8" rx="4" fill="#0f2229" opacity=".35"/></svg><figcaption>Search</figcaption></figure><figure><svg viewBox="0 0 240 150" aria-hidden="true"><rect x="34" y="18" width="172" height="116" rx="14" fill="#e8ebe4"/><path d="M38 26l82 62 82-62" fill="none" stroke="#0f2229" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M103 88V76a17 17 0 0 1 34 0v12" fill="none" stroke="#0f2229" stroke-width="7"/><rect x="92" y="86" width="56" height="46" rx="10" fill="#0f2229"/><circle cx="120" cy="105" r="6" fill="#dcdccb"/><path d="M120 107v12" stroke="#dcdccb" stroke-width="5" stroke-linecap="round"/></svg><figcaption>PGP encryption</figcaption></figure><figure><svg viewBox="0 0 240 150" aria-hidden="true"><rect x="8" y="12" width="224" height="128" rx="14" fill="#e8ebe4" opacity=".65"/><rect x="24" y="30" width="52" height="8" rx="4" fill="#0f2229" opacity=".35"/><rect x="24" y="50" width="40" height="8" rx="4" fill="#0f2229" opacity=".35"/><rect x="20" y="70" width="66" height="28" rx="9" fill="#e8ebe4" stroke="#0f2229" stroke-width="4"/><rect x="32" y="80" width="42" height="8" rx="4" fill="#0f2229"/><path d="M96 84l14-10v20z" fill="#0f2229"/><rect x="108" y="44" width="116" height="82" rx="13" fill="#0f2229"/><text x="122" y="70" fill="#e8ebe4" font-size="15" font-weight="600">Start here</text><g fill="#e8ebe4"><circle cx="126" cy="105" r="5" fill="#dcdccb"/><circle cx="142" cy="105" r="5" opacity=".4"/><circle cx="158" cy="105" r="5" opacity=".4"/></g><path d="M190 105h18m-7-7l7 7-7 7" fill="none" stroke="#dcdccb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Guided tours</figcaption></figure></div>
+      </article>
 
-      <!-- Contact -->
-      <section id="contact" class="flex items-center justify-center h-screen relative z-30 transition-opacity ease-in-out duration-300 snap-center shrink-0">
-        <div>
-          <div class="max-w-screen px-4 sm:px-6 lg:px-8">
-            <div class="py-10">
-              <div class="text-center">
-                <h2 class="text-4xl font-extrabold text-[#1e2452] sm:text-5xl sm:tracking-tight lg:text-6xl mb-4" style="font-family: 'Titillium Web', sans-serif;">Contact</h2>
-                <div class="flex justify-center backdrop-filter backdrop-blur-sm rounded-md p-4">
-                  <div class="mx-auto max-w-screen-md">
-                    <p class="mb-4 font-light text-center sm:text-xl text-[#1e2452] w-full" style="font-family: 'Quicksand'">I'd love to hear from you! Feel free to reach out through the contact form below or connect with me via email at sumanthakukkeka@gmail.com. Let's collaborate and bring your ideas to life!</p>
-                    <form action="#contact" class="space-y-6 text-left" id="form">
-                        <div>
-                            <label for="email" class="block mb-2 text-sm font-medium" style="font-family: 'Quicksand'">Your email</label>
-                            <input type="email" id="email" class="shadow-sm rounded-md text-[#1e2452] w-full font-semibold" name="Email" placeholder="name@gmail.com" required style="font-family: 'Quicksand'">
-                        </div>
-                        <div>
-                            <label for="subject" class="block mb-2 text-sm font-medium" style="font-family: 'Quicksand'">Subject</label>
-                            <input type="text" id="subject" class="block p-3 w-full text-sm rounded-lg text-[#1e2452] font-semibold" name="Subject" placeholder="Let me know how I can help you" required style="font-family: 'Quicksand'">
-                        </div>
-                        <div class="sm:col-span-2">
-                            <label for="message" class="block mb-2 text-sm font-medium" style="font-family: 'Quicksand'">Your message</label>
-                            <textarea id="message" rows="6" class="block p-2.5 w-full text-sm rounded-md font-semibold text-[#1e2452]" name="Message" placeholder="Leave a comment..." style="font-family: 'Quicksand'"></textarea>
-                        </div>
-                        <button type="submit" id="submit" class="py-3 px-5 text-sm font-medium text-center rounded-lg bg-[#1e2452] text-white" style="font-family: 'Quicksand'">Send message</button>
-                    </form>
-                </div>
-                </div>
-              </div>
-            </div>
-          </div>
+      <article class="stop">
+        <div class="tale">
+          <p class="when">Nov 2025</p>
+          <h3>Where I am now</h3>
+          <p>I’m at <a href="https://www.fulfil.io/">Fulfil</a>, which makes ERP software for retail and distribution businesses. A month after joining, I finished my MCA in AI and ML.</p>
         </div>
-      </section>
-    </main>
+        <div class="art road"><svg viewBox="0 0 560 250" role="img" aria-label="Illustration: boxes travel from a shop to a delivery truck.">
+            <path d="M0 226h560" stroke="#456a74" stroke-width="5" stroke-linecap="round"/>
+            <rect x="22" y="92" width="160" height="134" fill="#9fb3b8"/>
+            <rect x="42" y="136" width="56" height="50" rx="6" fill="#7d9dac"/><rect x="116" y="136" width="46" height="90" rx="6" fill="#0f2229"/>
+            <path d="M10 60h184l10 40H0z" fill="#e8ebe4"/><path d="M10 60h31l-7 40H0zM71 60h31v40H68zM133 60h30l7 40h-34z" fill="#b9898f"/>
+            <path d="M0 100h34a17 17 0 0 1-34 0zM68 100h34a17 17 0 0 1-34 0zM136 100h34a17 17 0 0 1-34 0z" fill="#b9898f"/><path d="M34 100h34a17 17 0 0 1-34 0zM102 100h34a17 17 0 0 1-34 0zM170 100h34a17 17 0 0 1-34 0z" fill="#e8ebe4"/>
+            <path d="M190 200h180" stroke="#7596a0" stroke-width="8" stroke-linecap="round"/><g fill="#7596a0"><circle cx="210" cy="213" r="8"/><circle cx="260" cy="213" r="8"/><circle cx="310" cy="213" r="8"/><circle cx="355" cy="213" r="8"/></g>
+            <clipPath id="door"><path d="M184 140h220v64H184z"/></clipPath><g clip-path="url(#door)"><g class="belt"><use href="#box" x="-64"/><g id="box"><rect x="196" y="154" width="42" height="42" rx="5" fill="#dcdccb"/><path d="M217 154v16" stroke="#0f2229" stroke-width="5"/></g><use href="#box" x="64"/><use href="#box" x="128"/></g></g>
+            <path d="M376 100h112v110H376z" fill="#dfc077"/><path d="M488 138h34q8 0 12 8l16 30v34h-62z" fill="#e8ebe4"/><path d="M500 150h20l13 26h-33z" fill="#0f2229"/>
+            <g fill="#0f2229" stroke="#e8ebe4" stroke-width="6"><circle cx="412" cy="212" r="17"/><circle cx="512" cy="212" r="17"/></g>
+          </svg></div>
+      </article>
 
-    <footer class="backdrop-filter backdrop-blur-sm sm:flex sm:items-center sm:justify-between p-4 sm:p-6 xl:p-8 antialiased">
-      <p class="mb-4 text-sm text-center text-[#1e2452] sm:mb-0" style="font-family: 'Titillium Web', serif;">
-      </p>
-      <div class="flex justify-center items-center space-x-1">
-        <a href="https://www.linkedin.com/in/sumantha-ka/" target="_blank" data-tooltip-target="tooltip-linkedin" class="inline-flex justify-center p-2 text-gray-500 rounded-lg cursor-pointer dark:text-gray-400 dark:hover:text-white hover:text-gray-900 hover:bg-gray-100 dark:hover:bg-gray-600">
-          <svg aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 50 50" width="20px" height="20px">    
-            <path fill="currentColor" d="M41,4H9C6.24,4,4,6.24,4,9v32c0,2.76,2.24,5,5,5h32c2.76,0,5-2.24,5-5V9C46,6.24,43.76,4,41,4z M17,20v19h-6V20H17z M11,14.47c0-1.4,1.2-2.47,3-2.47s2.93,1.07,3,2.47c0,1.4-1.12,2.53-3,2.53C12.2,17,11,15.87,11,14.47z M39,39h-6c0,0,0-9.26,0-10 c0-2-1-4-3.5-4.04h-0.08C27,24.96,26,27.02,26,29c0,0.91,0,10,0,10h-6V20h6v2.56c0,0,1.93-2.56,5.81-2.56 c3.97,0,7.19,2.73,7.19,8.26V39z"/>
-          </svg>
-          <span class="sr-only">Linkedin</span>
-        </a>
-        <div id="tooltip-linkedin" role="tooltip" class="inline-block absolute invisible z-10 py-2 px-3 text-sm font-medium text-white bg-gray-900 rounded-lg shadow-sm opacity-0 transition-opacity duration-300 tooltip dark:bg-gray-700">
-            Connect on Linkedin
-            <div class="tooltip-arrow" data-popper-arrow></div>
+      <article class="stop">
+        <div class="tale">
+          <p class="when">2026</p>
+          <h3>The one I built for home</h3>
+          <p>CCTV apps aren’t good enough for today. The AI alerts aren’t reliable, and they often want you to opt in to a cloud you don’t need.</p>
+          <p>So I built Kaavalu, “guard” in Kannada: a simple Android app for the whole family. Watch the cameras live, play back all of them in sync, see who came by, and save a clip to share. It works away from home too, with no VPN app to switch on.</p>
+          <p>Behind it, a small AI model watches for people and vehicles. Telegram is just the doorbell: it sends a photo, and one tap opens the app at that moment.</p>
+          <p>It all runs at home, on a server or an old laptop you have lying around.</p>
+          <p class="made">Python, Go, Kotlin, YOLO, Tailscale</p>
+            <a class="more" href="https://github.com/sumanthaka/kaavalu">Kaavalu on GitHub</a>
         </div>
-        <a href="https://twitter.com/KaSumantha" target="_blank" data-tooltip-target="tooltip-twitter" class="inline-flex justify-center p-2 text-gray-500 rounded-lg cursor-pointer dark:text-gray-400 dark:hover:text-white hover:text-gray-900 hover:bg-gray-100 dark:hover:bg-gray-600">
-            <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20">
-                <path fill="currentColor" d="M12.186 8.672 18.743.947h-2.927l-5.005 5.9-4.44-5.9H0l7.434 9.876-6.986 8.23h2.927l5.434-6.4 4.82 6.4H20L12.186 8.672Zm-2.267 2.671L8.544 9.515 3.2 2.42h2.2l4.312 5.719 1.375 1.828 5.731 7.613h-2.2l-4.699-6.237Z"/>
-            </svg>
-            <span class="sr-only">Twitter</span>
-        </a>
-        <div id="tooltip-twitter" role="tooltip" class="inline-block absolute invisible z-10 py-2 px-3 text-sm font-medium text-white bg-gray-900 rounded-lg shadow-sm opacity-0 transition-opacity duration-300 tooltip dark:bg-gray-700">
-            Follow on Twitter
-            <div class="tooltip-arrow" data-popper-arrow></div>
-        </div>
-        <a href="https://github.com/sumanthaka" target="_blank" data-tooltip-target="tooltip-github" class="inline-flex justify-center p-2 text-gray-500 rounded-lg cursor-pointer dark:text-gray-400 dark:hover:text-white hover:text-gray-900 hover:bg-gray-100 dark:hover:bg-gray-600">
-            <svg class="w-4 h-4" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
-                <path fill-rule="evenodd" d="M10 .333A9.911 9.911 0 0 0 6.866 19.65c.5.092.678-.215.678-.477 0-.237-.01-1.017-.014-1.845-2.757.6-3.338-1.169-3.338-1.169a2.627 2.627 0 0 0-1.1-1.451c-.9-.615.07-.6.07-.6a2.084 2.084 0 0 1 1.518 1.021 2.11 2.11 0 0 0 2.884.823c.044-.503.268-.973.63-1.325-2.2-.25-4.516-1.1-4.516-4.9A3.832 3.832 0 0 1 4.7 7.068a3.56 3.56 0 0 1 .095-2.623s.832-.266 2.726 1.016a9.409 9.409 0 0 1 4.962 0c1.89-1.282 2.717-1.016 2.717-1.016.366.83.402 1.768.1 2.623a3.827 3.827 0 0 1 1.02 2.659c0 3.807-2.319 4.644-4.525 4.889a2.366 2.366 0 0 1 .673 1.834c0 1.326-.012 2.394-.012 2.72 0 .263.18.572.681.475A9.911 9.911 0 0 0 10 .333Z" clip-rule="evenodd"/>
-            </svg>
-            <span class="sr-only">Github</span>
-        </a>
-        <div id="tooltip-github" role="tooltip" class="inline-block absolute invisible z-10 py-2 px-3 text-sm font-medium text-white bg-gray-900 rounded-lg shadow-sm opacity-0 transition-opacity duration-300 tooltip dark:bg-gray-700">
-            Follow on GitHub
-            <div class="tooltip-arrow" data-popper-arrow></div>
-        </div>
-    </div>
-    </footer>
-  </div>
-  <script>
-    function getRandomValue(min, max) {
-      return Math.random() * (max - min) + min;
-    }
+        <div class="art sage"><svg viewBox="0 0 560 440" role="img" aria-label="Illustration: a camera view of a front gate at night, with a box around a person and an alert that says someone is at the front gate.">
+            <clipPath id="cam"><rect width="520" height="350" rx="26"/></clipPath>
+            <g clip-path="url(#cam)">
+              <rect width="520" height="350" fill="#0f2229"/>
+              <circle cx="96" cy="92" r="30" fill="#dcdccb"/>
+              <g fill="#e8ebe4"><circle cx="190" cy="60" r="2.5"/><circle cx="262" cy="104" r="2"/><circle cx="330" cy="46" r="2.5"/><circle cx="410" cy="88" r="2"/><circle cx="42" cy="158" r="2"/></g>
+              <path d="M0 230q70-46 150-14t170-12 200 18v130H0z" fill="#17323a"/>
+              <path d="M0 284h520v66H0z" fill="#1d3d46"/>
+              <path d="M0 176h92v116H0zM428 176h92v116h-92z" fill="#7d9dac"/>
+              <path d="M0 164h102v16H0zM418 164h102v16H418z" fill="#9fb3b8"/>
+              <g stroke="#7596a0" stroke-width="7" stroke-linecap="round"><path d="M112 196v92M138 196v92M164 196v92M358 196v92M384 196v92M408 196v92M106 214h66M350 214h64"/></g>
+              <path class="cone" d="M452 150L150 350h250z" fill="#dfc077"/>
+              <g class="walker"><path class="leg" d="M238 262h20v50h-20z" fill="#e8ebe4"/><path class="leg two" d="M266 262h20v50h-20z" fill="#e8ebe4"/><g fill="#b9898f"><circle cx="262" cy="168" r="20"/><path d="M230 226q0-32 32-32t32 32v44h-64z"/></g></g>
+              <path d="M474 164v-16" stroke="#7596a0" stroke-width="7"/><g transform="rotate(-24 474 142)"><rect x="446" y="130" width="52" height="24" rx="8" fill="#e8ebe4"/><circle cx="452" cy="142" r="7" fill="#0f2229"/><circle class="led" cx="488" cy="142" r="3.500" fill="#dfc077"/></g>
+              <g class="detect" fill="none" stroke="#dfc077" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M208 160v-26h26M290 134h26v26M316 296v26h-26M234 322h-26v-26"/></g>
+              <g class="detect"><rect x="208" y="98" width="78" height="26" rx="8" fill="#dfc077"/><text x="247" y="116" text-anchor="middle" fill="#0f2229" font-size="15" font-weight="600">person</text></g>
+              <circle cx="410" cy="32" r="6" fill="#dfc077"/><text x="424" y="37" fill="#e8ebe4" font-size="15">Front Gate</text>
+            </g>
+            <g class="alert">
+              <rect x="286" y="318" width="268" height="112" rx="22" fill="#e8ebe4"/>
+              <image href="./assets/kaavalu.png" x="302" y="334" width="40" height="40"/>
+              <text x="354" y="350" fill="#0f2229" font-size="16" font-weight="600">Person at Front Gate</text>
+              <text x="354" y="371" fill="#4b5f66" font-size="14">Telegram, just now</text>
+              <rect x="302" y="386" width="236" height="32" rx="10" fill="#0f2229"/><text x="420" y="407" text-anchor="middle" fill="#e8ebe4" font-size="14" font-weight="500">Watch recording</text>
+            </g>
+          </svg><svg class="app" viewBox="0 0 560 372" role="img" aria-label="Illustration: the Kaavalu app playing back four cameras together, with detections marked on the timeline and a Save clip button.">
+            <rect width="560" height="372" rx="26" fill="#0f2229"/>
+            <text x="24" y="38" fill="#e8ebe4" font-size="19" font-weight="600">Kaavalu app</text><text x="536" y="38" fill="#9fb3b8" font-size="16" text-anchor="end">All cameras, in sync</text>
+            <svg x="24" y="56" width="252" height="112" viewBox="0 0 252 112"><rect width="252" height="112" rx="12" fill="#1d3d46"/><path d="M0 84h252v16a12 12 0 0 1-12 12H12a12 12 0 0 1-12-12z" fill="#17323a"/><path d="M0 48h46v42H0zM206 48h46v42h-46z" fill="#7d9dac"/><circle cx="126" cy="50" r="9" fill="#b9898f"/><path d="M112 78q0-16 14-16t14 16v18h-28z" fill="#b9898f"/><rect x="102" y="34" width="48" height="68" rx="5" fill="none" stroke="#dfc077" stroke-width="3"/><text x="14" y="26" fill="#e8ebe4" font-size="15">Front Gate</text></svg><svg x="284" y="56" width="252" height="112" viewBox="0 0 252 112"><rect width="252" height="112" rx="12" fill="#1d3d46"/><path d="M0 82h252v18a12 12 0 0 1-12 12H12a12 12 0 0 1-12-12z" fill="#4f7a66"/><circle cx="178" cy="54" r="24" fill="#8aa597"/><path d="M178 58v36" stroke="#dcdccb" stroke-width="5" stroke-linecap="round"/><circle cx="84" cy="80" r="14" fill="#8aa597"/><text x="14" y="26" fill="#e8ebe4" font-size="15">Garden</text></svg><svg x="24" y="176" width="252" height="112" viewBox="0 0 252 112"><rect width="252" height="112" rx="12" fill="#1d3d46"/><path d="M0 88h252v12a12 12 0 0 1-12 12H12a12 12 0 0 1-12-12z" fill="#17323a"/><path d="M66 88V72q0-6 8-8l18-4 14-16h44l18 18 16 4q6 2 6 8v14z" fill="#9a9db8"/><path d="M106 60l9-10h14v10zM136 50h11l10 10h-21z" fill="#0f2229"/><circle cx="96" cy="90" r="10" fill="#e8ebe4"/><circle cx="162" cy="90" r="10" fill="#e8ebe4"/><text x="14" y="26" fill="#e8ebe4" font-size="15">Parking</text></svg><svg x="284" y="176" width="252" height="112" viewBox="0 0 252 112"><rect width="252" height="112" rx="12" fill="#1d3d46"/><path d="M0 94h252v6a12 12 0 0 1-12 12H12a12 12 0 0 1-12-12z" fill="#17323a"/><rect x="100" y="30" width="52" height="64" rx="4" fill="#b9898f"/><circle cx="142" cy="64" r="3.500" fill="#0f2229"/><rect x="180" y="42" width="36" height="28" rx="4" fill="#dfc077"/><text x="14" y="26" fill="#e8ebe4" font-size="15">Back Door</text></svg>
+            <path d="M24 334h352" stroke="#456a74" stroke-width="8" stroke-linecap="round"/><path d="M92 334h22M206 334h34M318 334h14" stroke="#dfc077" stroke-width="8" stroke-linecap="round"/>
+            <g class="playhead"><path d="M222 316v36" stroke="#e8ebe4" stroke-width="5" stroke-linecap="round"/></g>
+            <rect x="402" y="312" width="134" height="44" rx="12" fill="#dfc077"/><text x="469" y="340" fill="#0f2229" font-size="17" font-weight="600" text-anchor="middle">Save clip</text>
+          </svg></div>
+      </article>
 
-    function setMotion(elementid, blobs, i) {
-      const element = document.getElementById(elementid);
-      // const maxX = element.parentNode.offsetWidth - element.offsetWidth;
-      const maxX = window.innerWidth - element.offsetWidth;
-      // const maxY = document.getElementsByTagName('body').offsetHeight - element.offsetHeight;
-      const maxY = window.innerHeight - element.offsetHeight;
-      let randomValX = Math.random() * maxX 
-      let randomValY = Math.random() * maxY
-      let n = 10
-      for(let j=0; j<blobs.length; j++){
-        if(j!=i){
-          if (parseFloat(document.getElementById(blobs[j]).style.left) == NaN){
-            continue;
-          }
-          if (parseFloat(document.getElementById(blobs[j]).style.top) == NaN){
-            continue;
-          }
-          let diffX = randomValX - parseFloat(document.getElementById(blobs[j]).style.left)
-          let diffY = randomValY - parseFloat(document.getElementById(blobs[j]).style.top)
-          let dist = Math.sqrt(diffX*diffX + diffY*diffY)
-          if(dist < 300){
-            randomValX = Math.random() * maxX
-            randomValY = Math.random() * maxY
-            if (n > 0){
-              n -= 1
-              j -= 1
-            }
-            else{
-              continue;
-            }
-          }
-        }
-      }
+    </section>
 
-      let visible = document.getElementById('about')
-      const rect = visible.getBoundingClientRect();
-      let y = Math.abs(rect.top)
-      let durationVal = randomValX / 100
-      durationVal = Math.max(20 - durationVal, durationVal)
-      // let durationVal = `${getRandomValue(3,6)}s`
-      element.style.transitionDuration = `${durationVal}s`; // Random duration between 3s and 6s
-      element.style.left = `${randomValX}px`; // Random initial position
-      element.style.top = `${randomValY + y}px`; // Random initial position
-    }
+    <section class="bye" id="contact">
+      <i class="sun" aria-hidden="true"></i>
+      <div class="wrap">
+        <h2>Say hello</h2>
+        <p>I’d love to hear from you.</p>
+        <p class="links">
+          <a href="mailto:sumanthakukkeka@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/sumantha-ka/">LinkedIn</a>
+          <a href="https://github.com/sumanthaka">GitHub</a>
+          <a href="https://twitter.com/KaSumantha">Twitter</a>
+        </p>
+      </div>
+    </section>
+  </main>
 
-    function setRandomMotion() {
-      for(let i=0; i<arguments.length; i++){
-        const element = document.getElementById(arguments[i]);
-        setMotion(arguments[i], arguments, i);
-        element.addEventListener('transitionend', () => {
-          setMotion(arguments[i], arguments, i);
-        });
-      }
-      let visible = document.getElementById('about')
-
-      const rect = visible.getBoundingClientRect();
-      let y = Math.abs(rect.top)
-      for(let i=0; i<arguments.length; i++){
-        const element = document.getElementById(arguments[i]);
-        element.style.transitionDuration = `${getRandomValue(3, 6)}s`; // Random duration between 3s and 6s
-        element.style.left = `${Math.random() * (window.innerWidth - element.offsetWidth)}px`; // Random initial position
-        element.style.top = `${Math.random() * (window.innerHeight - element.offsetHeight) + y}px`; // Random initial position
-      }
-    }
-
-    setRandomMotion('blob1', 'blob2', 'blob3', 'blob4');
-
-    window.addEventListener('resize', () => {
-      setRandomMotion('blob1', 'blob2', 'blob3', 'blob4');
-    });
-
-    function isInViewport(element) {
-        const rect = element.getBoundingClientRect();
-        return (
-            rect.top >= -(window.innerHeight/3.5) &&
-            rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) + window.innerHeight/3.5
-        );
-    }
-
-    ids = ['about', 'work', 'projects', 'skills','achievements', 'contact']
-    window.addEventListener('scroll', () => {
-      for(let i=0; i<ids.length; i++){
-        const element = document.getElementById(ids[i]);
-        if (isInViewport(element)) {
-          element.classList.remove('opacity-0');
-          element.classList.add('opacity-100');
-        } else {
-          element.classList.remove('opacity-100');
-          element.classList.add('opacity-0');
-        }
-      }
-      setRandomMotion('blob1', 'blob2', 'blob3', 'blob4');
-    });
-  </script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/Glide.js/3.0.2/glide.js"></script>
-  <script>
-    var glide04 = new Glide('.glide-04', {
-        type: 'carousel',
-        focusAt: 'center',
-        perView: 1,
-        autoplay: 3500,
-        animationDuration: 700,
-        gap: 24,
-        classes: {
-            activeNav: '[&>*]:bg-slate-700',
-        },
-        breakpoints: {
-            1024: {
-                perView: 1
-            },
-            640: {
-                perView: 1
-            }
-        },
-    });
-
-    glide04.mount();
-
-    var glide = new Glide('.glide', {
-        type: 'carousel',
-        focusAt: 'center',
-        perView: 1,
-        autoplay: 3500,
-        animationDuration: 700,
-        gap: 24,
-        classes: {
-            activeNav: '[&>*]:bg-slate-700',
-        },
-        breakpoints: {
-            1024: {
-                perView: 1
-            },
-            640: {
-                perView: 1
-            }
-        },
-    });
-
-    glide.mount();
-  </script>
-  <script>
-    const form = document.querySelector("#form")
-    const submitButton = document.querySelector("#submit")
-    const scriptURL = 'https://script.google.com/macros/s/AKfycbzrNaIr8WvUzWVRCCQT_fvC-FTO5RPZhHlolgstgpRGffBisd63O_jCuCnUqghftyJq/exec'
- 
-    form.addEventListener('submit', e => {
-      submitButton.disabled = true
-      e.preventDefault()
-      let requestBody = new FormData(form)
-      fetch(scriptURL, { method: 'POST', body: requestBody})
-        .then(response => {
-           submitButton.disabled = false
-          })
-        .catch(error => {
-          submitButton.disabled = false
-        }
-        )
-    })
- </script>
+  <script src="./journey.js"></script>
 </body>
 </html>
