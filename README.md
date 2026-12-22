@@ -12,8 +12,11 @@ I’m a software engineer in Bengaluru, working on backend and integrations. AI 
 
 ### Writing
 
+**[I remembered the photo, not the file name](https://medium.com/@sumanthakukkeka/i-remembered-the-photo-not-the-file-name-b70c763e85d7)**<br>
+How my photo search app works, and whether it’s worth a rebuild in today’s AI world.
+
 **[Vector Vision: Transform Your Local Image Search](https://medium.com/@sumanthakukkeka/vector-vision-transform-your-local-image-search-dd812cc1abe1)**<br>
-Finding a photo by describing it, when you can’t remember the file name.
+The first post, from 2024, with a demo video.
 
 ### Say hello
 
