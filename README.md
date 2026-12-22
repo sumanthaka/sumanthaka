@@ -1,7 +1,22 @@
-<h1 align="center">Hi 👋, I'm Sumantha K A</h1>
-<h3 align="center">A skilled Software Engineer with a strong foundation in full-stack development and a passion for creating innovative solutions. I specialize in Python and have extensive experience in Django, as well as modern frontend technologies such as React and Next.js. I thrive in collaborative environments and am dedicated to continuous learning and staying at the forefront of industry trends.</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sumanthaka&label=Profile%20views&color=0e75b6&style=flat" alt="sumanthaka" /> </p>
+## I like working out how systems fit together.
 
-- 👨‍💻 All of my projects are available at [https://sumanthaka.github.io/sumanthaka](https://sumanthaka.github.io/sumanthaka) 
-- 📝 I write articles on [https://dev.to/sumantha_ka](https://dev.to/sumantha_ka) 
-- 📫 How to reach me **sumanthakukkeka@gmail.com**
+I’m a software engineer in Bengaluru, working on backend and integrations. AI can write most of the lines now, so I care more about what comes before them: the architecture, and the decisions that are hard to undo.
+
+**[See how I got here →](https://sumanthaka.github.io/sumanthaka/)**
+
+### Lately
+
+- 🏠 Building a CCTV app the whole family can use, running at home with no camera company’s cloud
+- ✍️ Getting back into writing
+- 🤔 Wondering which of my old projects are worth a rebuild, now that AI can do the boring parts
+
+### Writing
+
+**[Vector Vision: Transform Your Local Image Search](https://medium.com/@sumanthakukkeka/vector-vision-transform-your-local-image-search-dd812cc1abe1)**<br>
+Finding a photo by describing it, when you can’t remember the file name.
+
+### Say hello
+
+📫 [sumanthakukkeka@gmail.com](mailto:sumanthakukkeka@gmail.com)<br>
+𝕏 [@KaSumantha](https://x.com/KaSumantha)<br>
+💼 [sumantha-ka](https://www.linkedin.com/in/sumantha-ka/) on LinkedIn
